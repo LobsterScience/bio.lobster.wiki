@@ -46,5 +46,8 @@ All of the scripts to run the various stock assessments, redo the frameworks or 
 Following the stock assessment framework of Sept 10-11, 2019 the methods and analyses for providing future stock assessments and stock status updates was determined. The following sections will allow for the development of stock assessment advice.
 ````
 ## Obtain the necessary ODBC data dumps to perform analyses
+Within bio.lobster/inst/LFA3438Framework/LFA35-38Assessment/
+Run all lines in 
+1.DataImport
 
 
