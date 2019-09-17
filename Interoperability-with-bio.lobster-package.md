@@ -43,12 +43,10 @@ In order to use the functionality of all components be sure to
 All of the scripts to run the various stock assessments, redo the frameworks or updates reside in the R/inst folder within the bio.lobster package. If you plan on altering code or contributing to this package it is best to clone it to your local repository and work within that folder. 
 
 ## Example LFA 35-38 Assessment
-Following the stock assessment framework of Sept 10-11, 2019 the methods and analyses for providing future stock assessments and stock status updates was determined. The following sections will allow for the development of stock assessment advice.
+Following the stock assessment framework of Sept 10-11, 2019 the methods and analyses for providing future stock assessments and stock status updates was determined. The following sections will allow for the development of stock assessment advice. It is vital to run 1.DataImport.r first to bootstrap the system. These scripts can be found in `bio.lobster/inst/LFA3438Framework/LFA35-38Assessment/`. Run all lines in each of the following files.
+My recommendation is not to source each file directly, but rather run through each script section by section to ensure proper execution.
+
 ````
-## Obtain the necessary ODBC data dumps to perform analyses
-Within bio.lobster/inst/LFA3438Framework/LFA35-38Assessment/
-Run all lines in each of the following files.
-My recommendation is not to source each component, but rather run through each script section by section to ensure proper execution.
 
 1.DataImport.r
  -- this will capture the data from the databases required to do the assessment. This must be run on a windows machine within DFO network and appropriate permissions on Oracle data tables.
