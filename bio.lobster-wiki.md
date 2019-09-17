@@ -42,12 +42,22 @@ require( bio.base ) # this should ideally be placed into your .Rprofile or in yo
 # Starting an analysis
 All of the scripts to run the various stock assessments, redo the frameworks or updates reside in the R/inst folder within the bio.lobster package. If you plan on altering code or contributing to this package it is best to clone it to your local repository and work within that folder. 
 
-##Example LFA 35-38 Assessment
+## Example LFA 35-38 Assessment
 Following the stock assessment framework of Sept 10-11, 2019 the methods and analyses for providing future stock assessments and stock status updates was determined. The following sections will allow for the development of stock assessment advice.
 ````
 ## Obtain the necessary ODBC data dumps to perform analyses
 Within bio.lobster/inst/LFA3438Framework/LFA35-38Assessment/
 Run all lines in 
-1.DataImport
+1.DataImport.r
+ -- this will capture the data from the databases required to do the assessment. This must be run on a windows machine within DFO network and appropriate permissions on Oracle data tables.
+
+2.stratifiedAnalysis.r
+ -- this performs the stratified analyses of indicators required as secondary or contextual for the stock status and updates
+
+3.stratifiedAnalysesCommercial.r
+ -- this will output the stratified commercial biomass trends from the RV survey 
+
+4.scallopSurveyIndicators.r
+ -- requires access to scallop databases or a data dump. Recruitment indicators from the scallop dredge. 
 
 
