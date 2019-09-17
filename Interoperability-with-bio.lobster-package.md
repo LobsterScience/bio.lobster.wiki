@@ -1,4 +1,4 @@
-# Bootstrapping your system 
+# Getting your system up and running
 Several packages and scripts will need to be available in order to make proper use of this repository.
 To ensure interoperability you will need to either:
 1. Alter your .Rprofile
