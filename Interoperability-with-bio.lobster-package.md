@@ -47,7 +47,9 @@ Following the stock assessment framework of Sept 10-11, 2019 the methods and ana
 ````
 ## Obtain the necessary ODBC data dumps to perform analyses
 Within bio.lobster/inst/LFA3438Framework/LFA35-38Assessment/
-Run all lines in 
+Run all lines in each of the following files.
+My recommendation is not to source each component, but rather run through each script section by section to ensure proper execution.
+
 1.DataImport.r
  -- this will capture the data from the databases required to do the assessment. This must be run on a windows machine within DFO network and appropriate permissions on Oracle data tables.
 
