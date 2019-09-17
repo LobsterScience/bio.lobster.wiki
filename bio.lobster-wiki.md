@@ -55,9 +55,38 @@ Run all lines in
  -- this performs the stratified analyses of indicators required as secondary or contextual for the stock status and updates
 
 3.stratifiedAnalysesCommercial.r
- -- this will output the stratified commercial biomass trends from the RV survey 
+ -- this will output the stratified commercial biomass trends from the RV survey. Needed for secondary indicator and relative F estimation
 
 4.scallopSurveyIndicators.r
- -- requires access to scallop databases or a data dump. Recruitment indicators from the scallop dredge. 
+ -- requires access to scallop databases or a data dump. Recruitment indicators from the scallop dredge. Secondary indicators for LFA 35, 36
 
+5.stratifiedAnalysisRecruits.r
+ -- secondary recruitment indicator for LFA 35-38 combined.
+
+6.stratifiedAnalysisBerried.r
+ -- survey index of berried females. Secondary indicator
+
+7.giniFisheryFootprint.r
+ --contextual indicator of the patchiness of the fishery
+
+8.PredatorIndex.r
+ -- index of biomass and abundance of reported lobster predators in the RV survey. Contextual indicator
+
+9.bottomTemperature.r
+ -- bottom temperature trends from the RV survey in July for LFA 35-38. Contextual indicator
+
+10.landingsSurveyRelF.r
+ -- landings plots by LFA, relative fishing mortality from the combined landings in LFAs 35-38 and the RV survey commercial biomass for the area
+
+11.LFA3538Assessment.R
+ -- mixture of analyses for LFA 35 - 38 including the commercial catch rate modelling, temperature modelling, fishery footprint maps, fsrs recruitment indicators for LFA 35
+
+12.refPoints.r
+ -- estimation and plots of the reference points and stock status zones for LFA 35 - 38 using the commercial catch rates.
+
+13.CPUEextended.r
+ -- simple plots of an extended time series of raw commercial catch rates using historical and contemporary time series.
+
+14.lobster.sim.r
+ -- harvest strategy simulation model to explore the biological and productivity metrics association with various harvest strategies.
 
