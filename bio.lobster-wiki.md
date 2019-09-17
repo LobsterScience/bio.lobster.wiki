@@ -1,0 +1,50 @@
+# Bootstrapping your system 
+Several packages and scripts will need to be available in order to make proper use of this repository.
+To ensure interoperability you will need to either:
+1. Alter your .Rprofile
+2. Source a script 
+which will include the following
+````
+	oracle.personal.user = "xxxx"
+        oracle.personal.password = "xxxx"
+	homedir = path.expand("xxxx")
+	bio.workdirectory = file.path( "XXXX" )		 
+        bio.directory = file.path("XXXX")
+	bio.datadirectory = file.path("XXXX")
+        tmpdir = file.path( "XXXX")
+        work_root = file.path( "XXXX" )  
+        code_root = file.path( "XXXX" )   
+        data_root = file.path("XXX")   
+````
+You will also need to install several packages from github including:
+````
+# to enable inter-operability with github
+install.packages( "devtools", dependencies=TRUE )
+require( devtools ) 
+
+# this is to bootstrap the bio.* suite of tools
+install_github( "PopulationEcologyDivision/bio.base" ) 
+install_github( "PopulationEcologyDivision/bio.utilities" ) 
+install_github( "PopulationEcologyDivision/bio.polygons" ) 
+install_github( "PopulationEcologyDivision/bio.groundfish" ) 
+install_github( "LobsterScience/bio.lobster" ) 
+install_github( "amcook/bio.survey" ) 
+install_github( "amcook/bio.ccir" ) 
+install_github( "BradHubley/SpatialHub" ) 
+
+# Additional packages that are required
+require(bio.base)
+RLibrary( c('RODBC', 'rgdal',"devtools","roxygen2","geosphere", "chron","fields",  "parallel","sp","spatstat","PBSmapping","RColorBrewer" , 'lattice', 'MASS', 'doBy', 'bio.lobster', 'bio.polygons', 'bio.utilities', 'bio.survey', "lubridate","SpatialHub")) 
+````
+## In order to use the functionality:
+require( bio.base ) # this should ideally be placed into your .Rprofile or in your source script
+
+# Starting an analysis
+All of the scripts to run the various stock assessments, redo the frameworks or updates reside in the R/inst folder within the bio.lobster package. If you plan on altering code or contributing to this package it is best to clone it to your local repository and work within that folder. 
+
+##Example LFA 35-38 Assessment
+Following the stock assessment framework of Sept 10-11, 2019 the methods and analyses for providing future stock assessments and stock status updates was determined. The following sections will allow for the development of stock assessment advice.
+````
+## Obtain the necessary ODBC data dumps to perform analyses
+
+
