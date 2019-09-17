@@ -36,8 +36,8 @@ install_github( "BradHubley/SpatialHub" )
 require(bio.base)
 RLibrary( c('RODBC', 'rgdal',"devtools","roxygen2","geosphere", "chron","fields",  "parallel","sp","spatstat","PBSmapping","RColorBrewer" , 'lattice', 'MASS', 'doBy', 'bio.lobster', 'bio.polygons', 'bio.utilities', 'bio.survey', "lubridate","SpatialHub")) 
 ````
-## In order to use the functionality:
-require( bio.base ) # this should ideally be placed into your .Rprofile or in your source script
+In order to use the functionality of all components be sure to 
+<require( bio.base )> in either your .Rprofile or in your source script
 
 # Starting an analysis
 All of the scripts to run the various stock assessments, redo the frameworks or updates reside in the R/inst folder within the bio.lobster package. If you plan on altering code or contributing to this package it is best to clone it to your local repository and work within that folder. 
